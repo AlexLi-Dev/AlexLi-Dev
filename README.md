@@ -23,21 +23,20 @@
 
 ## 👋 About me
 
-嗨，我是 **Lutong**，一名软件工程师、**Go** 文化推动者、开源生态贡献者。
+嗨，我是 **Lutong**，软件工程师、**Go** 文化推动者、开源生态贡献者。
 
 我相信：**The greatest business model in the world is altruism.**
 
-曾就职于**Tencent**、**ByteDance**。
+曾就职于 **Tencent**、**ByteDance**。喜欢把复杂问题拆清楚，把想法做成真正可用的软件，也会在个人博客、掘金和 CSDN 记录工程实践与思考。
 
-我喜欢把复杂问题拆清楚，把想法做成真正可用的软件，也会在个人博客、掘金和 CSDN 记录工程实践与思考。
+- 🔭 目前在 **ByteDance**
+- 🌱 正在学习 **Go**
+- 🧩 关注软件工程与实际问题解决
+- ✍️ 记录技术实践与学习过程
+- 🤝 欢迎有意义的技术交流与合作
 
-- 🔭 Working at **ByteDance**
-- 🌱 Learning **Go**
-- 🧩 Interested in software engineering and practical problem solving
-- ✍️ Writing about technology and what I learn along the way
-- 🤝 Open to meaningful technical conversations and collaboration
+---
 
-<!-- ======================= CURRENT FOCUS ======================= -->
 ## 🎯 Current focus
 
 <table>
@@ -57,7 +56,8 @@
   </tr>
 </table>
 
-<!-- ======================= GITHUB ACTIVITY ======================= -->
+---
+
 ## 📊 GitHub activity
 
 <p align="center">
@@ -65,7 +65,8 @@
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlexLi-Dev&layout=compact&hide_border=true&theme=transparent&title_color=2563EB&text_color=64748B" alt="Most used languages"/>
 </p>
 
-<!-- ======================= FIND ME ======================= -->
+---
+
 ## 🔗 Find me online
 
 <p align="center">
